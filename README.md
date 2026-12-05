@@ -1,6 +1,6 @@
 # Satriel: modesty glasses (software v0)
 
-**Demo video:** https://drive.google.com/file/d/1er8G_Vfg0HfjiYxPKT_Mgntag5ZM2rui/view
+**Demo video:** https://drive.google.com/file/d/1er8G_Vfg0HfjiYxPKT_Mgntag5ZM2rui/view (also in [`demo/Satriel_demo.mp4`](demo/Satriel_demo.mp4))
 
 Satriel is a pair of see-through glasses for people of faith (Muslims, Orthodox Jews, conservative Christians) who want to guard their gaze in the real world, not only on screens. This repository is the software prototype.
 
